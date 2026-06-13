@@ -1,3 +1,8 @@
+
+
+# All-DSA-implementations-cpp
+Comprehensive C++ implementations of Data Structures and Algorithms, from fundamentals to advanced topics.
+
 # DSA (Data Structures & Algorithms) Collection
 
 A collection of C/C++ examples and practice problems implementing common data structures and algorithms. This repository contains standalone example programs suitable for study, testing, and interview preparation.
@@ -52,4 +57,5 @@ Subfolder: `cpp/`
 - `cpp/basicc++.cpp`: Basic C++ examples and templates.
 - `cpp/Bitmanupulaton/` : Bit manipulation examples (folder name preserved as in repo).
 - `cpp/enum.cpp`: Examples demonstrating `enum` usage.
+
 
